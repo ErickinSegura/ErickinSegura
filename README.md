@@ -2,7 +2,7 @@
   
 # 🦁 Erick Segura Sánchez
 ### Computer Science Student at Tec de Monterrey ⚡💙
-### Software Engineer Intern @ Oracle
+### Software Engineer @ Oracle
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://portafolio-erick-ss.vercel.app/)
 
 </div>

@@ -1,7 +1,7 @@
 <div align="center">
   
 # 🦁 Erick Segura Sánchez
-### Computer Science Student at Tec de Monterrey ⚡💙
+### Computer Science Grad at Tec de Monterrey ⚡💙
 ### Software Engineer @ Oracle
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://portafolio-erick-ss.vercel.app/)
 
@@ -13,7 +13,6 @@ class ErickSegura:
     def __init__(self):
         self.name = "Erick"
         self.age = 22
-        self.current_semester = 8
 ```
 
 ## Academic Projects

@@ -1,0 +1,42 @@
+{
+  "user": "ErickinSegura",
+  "links": [
+    { "name": "Portfolio", "url": "https://ersegura.deltalnx.com/en" },
+    { "name": "CV", "url": "https://ersegura.deltalnx.com/Erick-Segura-CV-EN.pdf" },
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/erick-segura-sanchez/" },
+    { "name": "Email", "url": "mailto:erickseguraog@gmail.com" }
+  ],
+  "repos": [
+    {
+      "repo": "pendulum-rv",
+      "name": "Pendulum",
+      "text": "A Minecraft server with team challenges, bingo and waves of custom enemies.",
+      "website": "https://pendulum-web-hazel.vercel.app"
+    },
+    {
+      "repo": "AREL",
+      "name": "Rift",
+      "text": "A web platform and Telegram bot for managing agile projects."
+    },
+    {
+      "repo": "Turings",
+      "text": "An educational platform where students earn a virtual currency they trade for academic benefits.",
+      "website": "https://turings-theta.vercel.app"
+    },
+    {
+      "repo": "SECAL-SACV",
+      "name": "JurAid",
+      "text": "An Android app that digitizes the cases and appointments of a university criminal law clinic."
+    },
+    {
+      "repo": "Zucaritas-TM",
+      "name": "AWAQ Gamification",
+      "text": "A video game that trains future biomonitors of the NGO Awaq in sampling methods."
+    },
+    {
+      "repo": "seguidor-de-linea",
+      "name": "Drone line follower",
+      "text": "A program that flies a DJI Tello drone along a line. 2nd place at the Mechatronics Grand Prix."
+    }
+  ]
+}

@@ -145,6 +145,10 @@ function button(label, x, y) {
     return { width, drawing: path(outline, DIM) + path(corners, WHITE) + write(label, x + 21, y + 26, 20, WHITE, 700) };
 }
 
+// Says that a title is a link: an arrow leaving towards the top right.
+const arrow = (x, y) => box(x + 4, y, 14, 4) + box(x + 14, y + 4, 4, 10)
+    + Array.from({ length: 7 }, (_, step) => box(x + step * CELL, y + 14 - step * CELL, 4, 4)).join("");
+
 function drawLink({ name }, width) {
     const { width: across } = button(name, 0, 0);
     save(`link-${name.toLowerCase()}`, width, 72, button(name, Math.round((width - across) / 4) * 2, 16).drawing, { clear: [[10, 8, width - 10, 64]] });
@@ -224,7 +228,7 @@ function drawCard({ id, name, text, languages, commits, stargazerCount, date, we
     const content = path(trail, RED)
         // The latest one beats.
         + path(glow(star.x, star.y, 15), RED, index ? "" : ' class="beat"') + path(cross(star.x, star.y), RED) + path(box(star.x - 2, star.y - 3, 6, 6), "#fff0ea")
-        + write(name, LEFT, 46, 38, WHITE, 700)
+        + write(name, LEFT, 46, 38, WHITE, 700) + path(arrow(LEFT + Math.round(widthOf(name, 38, 700) / CELL) * CELL + 12, 26), RED)
         + lines.map((words, row) => write(words, LEFT, 78 + row * 29, 24, TEXT)).join("") + bars + details;
     save(`repo-${id}`, WIDTH, height, content, { clear: [[LEFT - 8, 0, WIDTH, height]] });
     if (website) save(`site-${id}`, WIDTH, 84, path(last ? "" : line(CROSSING, 0, CROSSING, 84), RED) + button("Website", LEFT, 10).drawing, { clear: [[LEFT - 8, 0, 260, 60]] });
